@@ -1,0 +1,2 @@
+runs	bytes_per_entity_day.median	bytes_per_entity_day.min	bytes_per_entity_day.max	extrap_N_HOSTS	extrap_N_MOSQ	extrap_SIM_DAYS	extrap_entity_days	extrap_state_gib.median	extrap_state_gib.min	extrap_state_gib.max
+36	37.8015631659056	35.8338264840183	43.209799086758	4000	8000	3650	43800000	1.54199867198865	1.46173089742661	1.76261104643345

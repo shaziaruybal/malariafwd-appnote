@@ -1,0 +1,1215 @@
+level	seed	year	class	N
+low	1	1	reinfection	1
+low	1	1	relapse, other lineage	1
+low	1	1	relapse, same lineage	43
+low	1	2	reinfection	1
+low	1	2	relapse, same lineage	23
+low	1	3	reinfection	11
+low	1	3	relapse, other lineage	1
+low	1	3	relapse, same lineage	119
+low	1	4	reinfection	24
+low	1	4	relapse, same lineage	200
+low	1	5	reinfection	43
+low	1	5	relapse, same lineage	168
+low	1	6	reinfection	59
+low	1	6	relapse, same lineage	151
+low	1	7	reinfection	68
+low	1	7	relapse, same lineage	222
+low	1	8	reinfection	77
+low	1	8	relapse, same lineage	187
+low	1	9	reinfection	49
+low	1	9	relapse, same lineage	121
+low	1	10	reinfection	20
+low	1	10	relapse, same lineage	71
+low	1	11	reinfection	25
+low	1	11	relapse, same lineage	62
+low	1	12	reinfection	29
+low	1	12	relapse, same lineage	69
+low	1	13	reinfection	23
+low	1	13	relapse, same lineage	69
+low	1	14	reinfection	41
+low	1	14	relapse, same lineage	92
+low	1	15	reinfection	74
+low	1	15	relapse, same lineage	138
+low	1	16	reinfection	89
+low	1	16	relapse, same lineage	204
+low	1	17	reinfection	73
+low	1	17	relapse, same lineage	232
+low	1	18	reinfection	62
+low	1	18	relapse, same lineage	137
+low	1	19	reinfection	70
+low	1	19	relapse, same lineage	143
+low	1	20	reinfection	135
+low	1	20	relapse, same lineage	283
+low	1	21	reinfection	133
+low	1	21	relapse, same lineage	289
+low	1	22	reinfection	164
+low	1	22	relapse, same lineage	294
+low	1	23	reinfection	261
+low	1	23	relapse, same lineage	470
+low	1	24	reinfection	344
+low	1	24	relapse, same lineage	713
+low	1	25	reinfection	361
+low	1	25	relapse, same lineage	786
+low	1	26	reinfection	296
+low	1	26	relapse, same lineage	609
+low	1	27	reinfection	308
+low	1	27	relapse, same lineage	733
+low	1	28	reinfection	253
+low	1	28	relapse, same lineage	612
+low	1	29	reinfection	326
+low	1	29	relapse, same lineage	583
+low	1	30	reinfection	394
+low	1	30	relapse, same lineage	892
+low	1	31	reinfection	355
+low	1	31	relapse, same lineage	777
+low	1	32	reinfection	259
+low	1	32	relapse, same lineage	624
+low	1	33	reinfection	249
+low	1	33	relapse, same lineage	550
+low	1	34	reinfection	200
+low	1	34	relapse, same lineage	437
+low	1	35	reinfection	257
+low	1	35	relapse, same lineage	533
+low	1	36	reinfection	264
+low	1	36	relapse, same lineage	528
+low	1	37	reinfection	274
+low	1	37	relapse, same lineage	545
+low	1	38	reinfection	273
+low	1	38	relapse, same lineage	649
+low	1	39	reinfection	234
+low	1	39	relapse, same lineage	553
+low	1	40	reinfection	329
+low	1	40	relapse, same lineage	700
+low	1	41	reinfection	323
+low	1	41	relapse, same lineage	723
+low	1	42	reinfection	296
+low	1	42	relapse, same lineage	575
+low	1	43	reinfection	248
+low	1	43	relapse, same lineage	653
+low	1	44	reinfection	295
+low	1	44	relapse, same lineage	586
+low	1	45	reinfection	254
+low	1	45	relapse, same lineage	597
+low	1	46	reinfection	178
+low	1	46	relapse, same lineage	367
+low	1	47	reinfection	247
+low	1	47	relapse, same lineage	463
+low	1	48	reinfection	291
+low	1	48	relapse, same lineage	618
+low	1	49	reinfection	228
+low	1	49	relapse, same lineage	488
+low	1	50	reinfection	277
+low	1	50	relapse, same lineage	587
+low	2	1	reinfection	2
+low	2	1	relapse, other lineage	1
+low	2	1	relapse, same lineage	64
+low	2	2	reinfection	6
+low	2	2	relapse, same lineage	107
+low	2	3	reinfection	10
+low	2	3	relapse, other lineage	1
+low	2	3	relapse, same lineage	83
+low	2	4	reinfection	28
+low	2	4	relapse, same lineage	148
+low	2	5	reinfection	24
+low	2	5	relapse, same lineage	142
+low	2	6	reinfection	53
+low	2	6	relapse, same lineage	184
+low	2	7	reinfection	107
+low	2	7	relapse, same lineage	321
+low	2	8	reinfection	149
+low	2	8	relapse, same lineage	383
+low	2	9	reinfection	208
+low	2	9	relapse, same lineage	500
+low	2	10	reinfection	175
+low	2	10	relapse, same lineage	451
+low	2	11	reinfection	156
+low	2	11	relapse, same lineage	378
+low	2	12	reinfection	174
+low	2	12	relapse, same lineage	377
+low	2	13	reinfection	158
+low	2	13	relapse, same lineage	359
+low	2	14	reinfection	174
+low	2	14	relapse, same lineage	376
+low	2	15	reinfection	167
+low	2	15	relapse, same lineage	431
+low	2	16	reinfection	213
+low	2	16	relapse, same lineage	425
+low	2	17	reinfection	266
+low	2	17	relapse, same lineage	582
+low	2	18	reinfection	243
+low	2	18	relapse, same lineage	526
+low	2	19	reinfection	196
+low	2	19	relapse, same lineage	523
+low	2	20	reinfection	237
+low	2	20	relapse, same lineage	476
+low	2	21	reinfection	217
+low	2	21	relapse, same lineage	436
+low	2	22	reinfection	213
+low	2	22	relapse, same lineage	433
+low	2	23	reinfection	278
+low	2	23	relapse, same lineage	588
+low	2	24	reinfection	235
+low	2	24	relapse, same lineage	515
+low	2	25	reinfection	169
+low	2	25	relapse, same lineage	388
+low	2	26	reinfection	138
+low	2	26	relapse, same lineage	296
+low	2	27	reinfection	98
+low	2	27	relapse, same lineage	255
+low	2	28	reinfection	135
+low	2	28	relapse, same lineage	271
+low	2	29	reinfection	168
+low	2	29	relapse, same lineage	329
+low	2	30	reinfection	123
+low	2	30	relapse, same lineage	300
+low	2	31	reinfection	124
+low	2	31	relapse, same lineage	247
+low	2	32	reinfection	97
+low	2	32	relapse, same lineage	249
+low	2	33	reinfection	125
+low	2	33	relapse, same lineage	263
+low	2	34	reinfection	221
+low	2	34	relapse, same lineage	447
+low	2	35	reinfection	205
+low	2	35	relapse, same lineage	440
+low	2	36	reinfection	213
+low	2	36	relapse, same lineage	462
+low	2	37	reinfection	211
+low	2	37	relapse, same lineage	447
+low	2	38	reinfection	165
+low	2	38	relapse, same lineage	436
+low	2	39	reinfection	140
+low	2	39	relapse, same lineage	301
+low	2	40	reinfection	126
+low	2	40	relapse, same lineage	295
+low	2	41	reinfection	142
+low	2	41	relapse, same lineage	292
+low	2	42	reinfection	200
+low	2	42	relapse, same lineage	353
+low	2	43	reinfection	260
+low	2	43	relapse, same lineage	547
+low	2	44	reinfection	296
+low	2	44	relapse, same lineage	617
+low	2	45	reinfection	276
+low	2	45	relapse, same lineage	667
+low	2	46	reinfection	297
+low	2	46	relapse, same lineage	659
+low	2	47	reinfection	241
+low	2	47	relapse, same lineage	566
+low	2	48	reinfection	234
+low	2	48	relapse, same lineage	496
+low	2	49	reinfection	203
+low	2	49	relapse, same lineage	409
+low	2	50	reinfection	184
+low	2	50	relapse, same lineage	374
+low	3	1	reinfection	2
+low	3	1	relapse, same lineage	67
+low	3	2	reinfection	11
+low	3	2	relapse, same lineage	71
+low	3	3	reinfection	16
+low	3	3	relapse, same lineage	132
+low	3	4	reinfection	54
+low	3	4	relapse, other lineage	15
+low	3	4	relapse, same lineage	187
+low	3	5	reinfection	53
+low	3	5	relapse, other lineage	4
+low	3	5	relapse, same lineage	236
+low	3	6	reinfection	98
+low	3	6	relapse, other lineage	4
+low	3	6	relapse, same lineage	247
+low	3	7	reinfection	87
+low	3	7	relapse, other lineage	6
+low	3	7	relapse, same lineage	253
+low	3	8	reinfection	98
+low	3	8	relapse, other lineage	11
+low	3	8	relapse, same lineage	251
+low	3	9	reinfection	116
+low	3	9	relapse, other lineage	1
+low	3	9	relapse, same lineage	259
+low	3	10	reinfection	165
+low	3	10	relapse, other lineage	3
+low	3	10	relapse, same lineage	355
+low	3	11	reinfection	213
+low	3	11	relapse, other lineage	3
+low	3	11	relapse, same lineage	416
+low	3	12	reinfection	273
+low	3	12	relapse, other lineage	1
+low	3	12	relapse, same lineage	618
+low	3	13	reinfection	284
+low	3	13	relapse, other lineage	6
+low	3	13	relapse, same lineage	629
+low	3	14	reinfection	276
+low	3	14	relapse, other lineage	4
+low	3	14	relapse, same lineage	608
+low	3	15	reinfection	261
+low	3	15	relapse, other lineage	5
+low	3	15	relapse, same lineage	604
+low	3	16	reinfection	245
+low	3	16	relapse, other lineage	10
+low	3	16	relapse, same lineage	550
+low	3	17	reinfection	187
+low	3	17	relapse, other lineage	1
+low	3	17	relapse, same lineage	348
+low	3	18	reinfection	260
+low	3	18	relapse, same lineage	502
+low	3	19	reinfection	309
+low	3	19	relapse, same lineage	591
+low	3	20	reinfection	323
+low	3	20	relapse, same lineage	732
+low	3	21	reinfection	239
+low	3	21	relapse, same lineage	528
+low	3	22	reinfection	232
+low	3	22	relapse, same lineage	479
+low	3	23	reinfection	246
+low	3	23	relapse, same lineage	517
+low	3	24	reinfection	281
+low	3	24	relapse, same lineage	579
+low	3	25	reinfection	251
+low	3	25	relapse, same lineage	507
+low	3	26	reinfection	268
+low	3	26	relapse, same lineage	627
+low	3	27	reinfection	249
+low	3	27	relapse, same lineage	529
+low	3	28	reinfection	201
+low	3	28	relapse, same lineage	464
+low	3	29	reinfection	182
+low	3	29	relapse, same lineage	359
+low	3	30	reinfection	187
+low	3	30	relapse, same lineage	372
+low	3	31	reinfection	232
+low	3	31	relapse, same lineage	562
+low	3	32	reinfection	237
+low	3	32	relapse, same lineage	484
+low	3	33	reinfection	193
+low	3	33	relapse, same lineage	382
+low	3	34	reinfection	241
+low	3	34	relapse, same lineage	510
+low	3	35	reinfection	221
+low	3	35	relapse, same lineage	584
+low	3	36	reinfection	202
+low	3	36	relapse, same lineage	438
+low	3	37	reinfection	182
+low	3	37	relapse, same lineage	394
+low	3	38	reinfection	192
+low	3	38	relapse, same lineage	419
+low	3	39	reinfection	222
+low	3	39	relapse, same lineage	445
+low	3	40	reinfection	259
+low	3	40	relapse, same lineage	528
+low	3	41	reinfection	260
+low	3	41	relapse, same lineage	525
+low	3	42	reinfection	197
+low	3	42	relapse, same lineage	470
+low	3	43	reinfection	267
+low	3	43	relapse, same lineage	597
+low	3	44	reinfection	214
+low	3	44	relapse, same lineage	515
+low	3	45	reinfection	201
+low	3	45	relapse, same lineage	428
+low	3	46	reinfection	190
+low	3	46	relapse, same lineage	439
+low	3	47	reinfection	223
+low	3	47	relapse, same lineage	439
+low	3	48	reinfection	189
+low	3	48	relapse, same lineage	382
+low	3	49	reinfection	256
+low	3	49	relapse, same lineage	507
+low	3	50	reinfection	264
+low	3	50	relapse, same lineage	597
+moderate	1	1	reinfection	2
+moderate	1	1	relapse, same lineage	47
+moderate	1	2	reinfection	39
+moderate	1	2	relapse, other lineage	12
+moderate	1	2	relapse, same lineage	176
+moderate	1	3	reinfection	163
+moderate	1	3	relapse, other lineage	53
+moderate	1	3	relapse, same lineage	374
+moderate	1	4	reinfection	441
+moderate	1	4	relapse, other lineage	193
+moderate	1	4	relapse, same lineage	689
+moderate	1	5	reinfection	528
+moderate	1	5	relapse, other lineage	339
+moderate	1	5	relapse, same lineage	667
+moderate	1	6	reinfection	742
+moderate	1	6	relapse, other lineage	460
+moderate	1	6	relapse, same lineage	765
+moderate	1	7	reinfection	884
+moderate	1	7	relapse, other lineage	657
+moderate	1	7	relapse, same lineage	858
+moderate	1	8	reinfection	1015
+moderate	1	8	relapse, other lineage	795
+moderate	1	8	relapse, same lineage	878
+moderate	1	9	reinfection	969
+moderate	1	9	relapse, other lineage	790
+moderate	1	9	relapse, same lineage	951
+moderate	1	10	reinfection	947
+moderate	1	10	relapse, other lineage	733
+moderate	1	10	relapse, same lineage	806
+moderate	1	11	reinfection	961
+moderate	1	11	relapse, other lineage	678
+moderate	1	11	relapse, same lineage	928
+moderate	1	12	reinfection	982
+moderate	1	12	relapse, other lineage	744
+moderate	1	12	relapse, same lineage	865
+moderate	1	13	reinfection	929
+moderate	1	13	relapse, other lineage	746
+moderate	1	13	relapse, same lineage	850
+moderate	1	14	reinfection	850
+moderate	1	14	relapse, other lineage	667
+moderate	1	14	relapse, same lineage	866
+moderate	1	15	reinfection	968
+moderate	1	15	relapse, other lineage	735
+moderate	1	15	relapse, same lineage	820
+moderate	1	16	reinfection	1023
+moderate	1	16	relapse, other lineage	796
+moderate	1	16	relapse, same lineage	909
+moderate	1	17	reinfection	732
+moderate	1	17	relapse, other lineage	583
+moderate	1	17	relapse, same lineage	819
+moderate	1	18	reinfection	837
+moderate	1	18	relapse, other lineage	565
+moderate	1	18	relapse, same lineage	750
+moderate	1	19	reinfection	1006
+moderate	1	19	relapse, other lineage	735
+moderate	1	19	relapse, same lineage	831
+moderate	1	20	reinfection	975
+moderate	1	20	relapse, other lineage	701
+moderate	1	20	relapse, same lineage	944
+moderate	1	21	reinfection	1144
+moderate	1	21	relapse, other lineage	847
+moderate	1	21	relapse, same lineage	893
+moderate	1	22	reinfection	1027
+moderate	1	22	relapse, other lineage	871
+moderate	1	22	relapse, same lineage	821
+moderate	1	23	reinfection	955
+moderate	1	23	relapse, other lineage	839
+moderate	1	23	relapse, same lineage	771
+moderate	1	24	reinfection	925
+moderate	1	24	relapse, other lineage	664
+moderate	1	24	relapse, same lineage	790
+moderate	1	25	reinfection	903
+moderate	1	25	relapse, other lineage	726
+moderate	1	25	relapse, same lineage	882
+moderate	1	26	reinfection	912
+moderate	1	26	relapse, other lineage	713
+moderate	1	26	relapse, same lineage	787
+moderate	1	27	reinfection	966
+moderate	1	27	relapse, other lineage	721
+moderate	1	27	relapse, same lineage	870
+moderate	1	28	reinfection	1049
+moderate	1	28	relapse, other lineage	802
+moderate	1	28	relapse, same lineage	912
+moderate	1	29	reinfection	1112
+moderate	1	29	relapse, other lineage	874
+moderate	1	29	relapse, same lineage	894
+moderate	1	30	reinfection	996
+moderate	1	30	relapse, other lineage	742
+moderate	1	30	relapse, same lineage	850
+moderate	1	31	reinfection	1031
+moderate	1	31	relapse, other lineage	767
+moderate	1	31	relapse, same lineage	904
+moderate	1	32	reinfection	1162
+moderate	1	32	relapse, other lineage	886
+moderate	1	32	relapse, same lineage	989
+moderate	1	33	reinfection	1214
+moderate	1	33	relapse, other lineage	1038
+moderate	1	33	relapse, same lineage	1037
+moderate	1	34	reinfection	1248
+moderate	1	34	relapse, other lineage	1060
+moderate	1	34	relapse, same lineage	911
+moderate	1	35	reinfection	1057
+moderate	1	35	relapse, other lineage	835
+moderate	1	35	relapse, same lineage	818
+moderate	1	36	reinfection	1024
+moderate	1	36	relapse, other lineage	821
+moderate	1	36	relapse, same lineage	845
+moderate	1	37	reinfection	1032
+moderate	1	37	relapse, other lineage	760
+moderate	1	37	relapse, same lineage	958
+moderate	1	38	reinfection	1141
+moderate	1	38	relapse, other lineage	965
+moderate	1	38	relapse, same lineage	908
+moderate	1	39	reinfection	959
+moderate	1	39	relapse, other lineage	700
+moderate	1	39	relapse, same lineage	899
+moderate	1	40	reinfection	886
+moderate	1	40	relapse, other lineage	699
+moderate	1	40	relapse, same lineage	890
+moderate	1	41	reinfection	842
+moderate	1	41	relapse, other lineage	665
+moderate	1	41	relapse, same lineage	883
+moderate	1	42	reinfection	1175
+moderate	1	42	relapse, other lineage	841
+moderate	1	42	relapse, same lineage	870
+moderate	1	43	reinfection	1261
+moderate	1	43	relapse, other lineage	998
+moderate	1	43	relapse, same lineage	975
+moderate	1	44	reinfection	1120
+moderate	1	44	relapse, other lineage	934
+moderate	1	44	relapse, same lineage	877
+moderate	1	45	reinfection	1252
+moderate	1	45	relapse, other lineage	1047
+moderate	1	45	relapse, same lineage	988
+moderate	1	46	reinfection	1026
+moderate	1	46	relapse, other lineage	819
+moderate	1	46	relapse, same lineage	906
+moderate	1	47	reinfection	1021
+moderate	1	47	relapse, other lineage	798
+moderate	1	47	relapse, same lineage	864
+moderate	1	48	reinfection	1014
+moderate	1	48	relapse, other lineage	794
+moderate	1	48	relapse, same lineage	821
+moderate	1	49	reinfection	1071
+moderate	1	49	relapse, other lineage	779
+moderate	1	49	relapse, same lineage	868
+moderate	1	50	reinfection	1198
+moderate	1	50	relapse, other lineage	965
+moderate	1	50	relapse, same lineage	990
+moderate	2	1	relapse, same lineage	13
+moderate	2	2	reinfection	2
+moderate	2	2	relapse, same lineage	46
+moderate	2	3	reinfection	26
+moderate	2	3	relapse, other lineage	10
+moderate	2	3	relapse, same lineage	153
+moderate	2	4	reinfection	83
+moderate	2	4	relapse, other lineage	34
+moderate	2	4	relapse, same lineage	348
+moderate	2	5	reinfection	185
+moderate	2	5	relapse, other lineage	57
+moderate	2	5	relapse, same lineage	445
+moderate	2	6	reinfection	327
+moderate	2	6	relapse, other lineage	37
+moderate	2	6	relapse, same lineage	667
+moderate	2	7	reinfection	500
+moderate	2	7	relapse, other lineage	137
+moderate	2	7	relapse, same lineage	836
+moderate	2	8	reinfection	709
+moderate	2	8	relapse, other lineage	311
+moderate	2	8	relapse, same lineage	1054
+moderate	2	9	reinfection	821
+moderate	2	9	relapse, other lineage	501
+moderate	2	9	relapse, same lineage	986
+moderate	2	10	reinfection	925
+moderate	2	10	relapse, other lineage	720
+moderate	2	10	relapse, same lineage	911
+moderate	2	11	reinfection	836
+moderate	2	11	relapse, other lineage	575
+moderate	2	11	relapse, same lineage	893
+moderate	2	12	reinfection	942
+moderate	2	12	relapse, other lineage	726
+moderate	2	12	relapse, same lineage	859
+moderate	2	13	reinfection	923
+moderate	2	13	relapse, other lineage	644
+moderate	2	13	relapse, same lineage	806
+moderate	2	14	reinfection	1127
+moderate	2	14	relapse, other lineage	791
+moderate	2	14	relapse, same lineage	929
+moderate	2	15	reinfection	901
+moderate	2	15	relapse, other lineage	779
+moderate	2	15	relapse, same lineage	823
+moderate	2	16	reinfection	883
+moderate	2	16	relapse, other lineage	653
+moderate	2	16	relapse, same lineage	684
+moderate	2	17	reinfection	952
+moderate	2	17	relapse, other lineage	676
+moderate	2	17	relapse, same lineage	810
+moderate	2	18	reinfection	941
+moderate	2	18	relapse, other lineage	775
+moderate	2	18	relapse, same lineage	999
+moderate	2	19	reinfection	1069
+moderate	2	19	relapse, other lineage	891
+moderate	2	19	relapse, same lineage	958
+moderate	2	20	reinfection	1264
+moderate	2	20	relapse, other lineage	1069
+moderate	2	20	relapse, same lineage	1013
+moderate	2	21	reinfection	1001
+moderate	2	21	relapse, other lineage	864
+moderate	2	21	relapse, same lineage	964
+moderate	2	22	reinfection	976
+moderate	2	22	relapse, other lineage	722
+moderate	2	22	relapse, same lineage	784
+moderate	2	23	reinfection	993
+moderate	2	23	relapse, other lineage	734
+moderate	2	23	relapse, same lineage	806
+moderate	2	24	reinfection	955
+moderate	2	24	relapse, other lineage	758
+moderate	2	24	relapse, same lineage	905
+moderate	2	25	reinfection	1060
+moderate	2	25	relapse, other lineage	800
+moderate	2	25	relapse, same lineage	920
+moderate	2	26	reinfection	978
+moderate	2	26	relapse, other lineage	721
+moderate	2	26	relapse, same lineage	796
+moderate	2	27	reinfection	1114
+moderate	2	27	relapse, other lineage	841
+moderate	2	27	relapse, same lineage	939
+moderate	2	28	reinfection	995
+moderate	2	28	relapse, other lineage	787
+moderate	2	28	relapse, same lineage	826
+moderate	2	29	reinfection	934
+moderate	2	29	relapse, other lineage	849
+moderate	2	29	relapse, same lineage	868
+moderate	2	30	reinfection	930
+moderate	2	30	relapse, other lineage	769
+moderate	2	30	relapse, same lineage	791
+moderate	2	31	reinfection	1121
+moderate	2	31	relapse, other lineage	822
+moderate	2	31	relapse, same lineage	926
+moderate	2	32	reinfection	927
+moderate	2	32	relapse, other lineage	728
+moderate	2	32	relapse, same lineage	843
+moderate	2	33	reinfection	864
+moderate	2	33	relapse, other lineage	680
+moderate	2	33	relapse, same lineage	811
+moderate	2	34	reinfection	1033
+moderate	2	34	relapse, other lineage	771
+moderate	2	34	relapse, same lineage	827
+moderate	2	35	reinfection	886
+moderate	2	35	relapse, other lineage	708
+moderate	2	35	relapse, same lineage	863
+moderate	2	36	reinfection	991
+moderate	2	36	relapse, other lineage	746
+moderate	2	36	relapse, same lineage	808
+moderate	2	37	reinfection	891
+moderate	2	37	relapse, other lineage	612
+moderate	2	37	relapse, same lineage	922
+moderate	2	38	reinfection	1077
+moderate	2	38	relapse, other lineage	834
+moderate	2	38	relapse, same lineage	905
+moderate	2	39	reinfection	1018
+moderate	2	39	relapse, other lineage	876
+moderate	2	39	relapse, same lineage	874
+moderate	2	40	reinfection	989
+moderate	2	40	relapse, other lineage	774
+moderate	2	40	relapse, same lineage	942
+moderate	2	41	reinfection	879
+moderate	2	41	relapse, other lineage	732
+moderate	2	41	relapse, same lineage	679
+moderate	2	42	reinfection	885
+moderate	2	42	relapse, other lineage	587
+moderate	2	42	relapse, same lineage	827
+moderate	2	43	reinfection	1049
+moderate	2	43	relapse, other lineage	800
+moderate	2	43	relapse, same lineage	941
+moderate	2	44	reinfection	1090
+moderate	2	44	relapse, other lineage	973
+moderate	2	44	relapse, same lineage	935
+moderate	2	45	reinfection	1104
+moderate	2	45	relapse, other lineage	886
+moderate	2	45	relapse, same lineage	923
+moderate	2	46	reinfection	1103
+moderate	2	46	relapse, other lineage	920
+moderate	2	46	relapse, same lineage	888
+moderate	2	47	reinfection	1193
+moderate	2	47	relapse, other lineage	1005
+moderate	2	47	relapse, same lineage	934
+moderate	2	48	reinfection	991
+moderate	2	48	relapse, other lineage	823
+moderate	2	48	relapse, same lineage	859
+moderate	2	49	reinfection	929
+moderate	2	49	relapse, other lineage	688
+moderate	2	49	relapse, same lineage	796
+moderate	2	50	reinfection	1027
+moderate	2	50	relapse, other lineage	698
+moderate	2	50	relapse, same lineage	858
+moderate	3	1	reinfection	5
+moderate	3	1	relapse, other lineage	2
+moderate	3	1	relapse, same lineage	56
+moderate	3	2	reinfection	47
+moderate	3	2	relapse, other lineage	12
+moderate	3	2	relapse, same lineage	254
+moderate	3	3	reinfection	178
+moderate	3	3	relapse, other lineage	76
+moderate	3	3	relapse, same lineage	462
+moderate	3	4	reinfection	436
+moderate	3	4	relapse, other lineage	197
+moderate	3	4	relapse, same lineage	730
+moderate	3	5	reinfection	697
+moderate	3	5	relapse, other lineage	423
+moderate	3	5	relapse, same lineage	855
+moderate	3	6	reinfection	975
+moderate	3	6	relapse, other lineage	685
+moderate	3	6	relapse, same lineage	955
+moderate	3	7	reinfection	1037
+moderate	3	7	relapse, other lineage	820
+moderate	3	7	relapse, same lineage	962
+moderate	3	8	reinfection	892
+moderate	3	8	relapse, other lineage	709
+moderate	3	8	relapse, same lineage	843
+moderate	3	9	reinfection	914
+moderate	3	9	relapse, other lineage	686
+moderate	3	9	relapse, same lineage	792
+moderate	3	10	reinfection	777
+moderate	3	10	relapse, other lineage	573
+moderate	3	10	relapse, same lineage	768
+moderate	3	11	reinfection	775
+moderate	3	11	relapse, other lineage	496
+moderate	3	11	relapse, same lineage	698
+moderate	3	12	reinfection	833
+moderate	3	12	relapse, other lineage	534
+moderate	3	12	relapse, same lineage	824
+moderate	3	13	reinfection	965
+moderate	3	13	relapse, other lineage	708
+moderate	3	13	relapse, same lineage	946
+moderate	3	14	reinfection	989
+moderate	3	14	relapse, other lineage	795
+moderate	3	14	relapse, same lineage	979
+moderate	3	15	reinfection	965
+moderate	3	15	relapse, other lineage	748
+moderate	3	15	relapse, same lineage	759
+moderate	3	16	reinfection	924
+moderate	3	16	relapse, other lineage	593
+moderate	3	16	relapse, same lineage	800
+moderate	3	17	reinfection	1106
+moderate	3	17	relapse, other lineage	824
+moderate	3	17	relapse, same lineage	924
+moderate	3	18	reinfection	1006
+moderate	3	18	relapse, other lineage	826
+moderate	3	18	relapse, same lineage	882
+moderate	3	19	reinfection	924
+moderate	3	19	relapse, other lineage	725
+moderate	3	19	relapse, same lineage	840
+moderate	3	20	reinfection	847
+moderate	3	20	relapse, other lineage	571
+moderate	3	20	relapse, same lineage	786
+moderate	3	21	reinfection	749
+moderate	3	21	relapse, other lineage	551
+moderate	3	21	relapse, same lineage	723
+moderate	3	22	reinfection	678
+moderate	3	22	relapse, other lineage	412
+moderate	3	22	relapse, same lineage	651
+moderate	3	23	reinfection	799
+moderate	3	23	relapse, other lineage	506
+moderate	3	23	relapse, same lineage	721
+moderate	3	24	reinfection	594
+moderate	3	24	relapse, other lineage	423
+moderate	3	24	relapse, same lineage	696
+moderate	3	25	reinfection	852
+moderate	3	25	relapse, other lineage	569
+moderate	3	25	relapse, same lineage	764
+moderate	3	26	reinfection	934
+moderate	3	26	relapse, other lineage	681
+moderate	3	26	relapse, same lineage	717
+moderate	3	27	reinfection	993
+moderate	3	27	relapse, other lineage	702
+moderate	3	27	relapse, same lineage	743
+moderate	3	28	reinfection	955
+moderate	3	28	relapse, other lineage	765
+moderate	3	28	relapse, same lineage	898
+moderate	3	29	reinfection	816
+moderate	3	29	relapse, other lineage	589
+moderate	3	29	relapse, same lineage	813
+moderate	3	30	reinfection	1094
+moderate	3	30	relapse, other lineage	751
+moderate	3	30	relapse, same lineage	912
+moderate	3	31	reinfection	978
+moderate	3	31	relapse, other lineage	798
+moderate	3	31	relapse, same lineage	870
+moderate	3	32	reinfection	975
+moderate	3	32	relapse, other lineage	761
+moderate	3	32	relapse, same lineage	882
+moderate	3	33	reinfection	921
+moderate	3	33	relapse, other lineage	687
+moderate	3	33	relapse, same lineage	861
+moderate	3	34	reinfection	928
+moderate	3	34	relapse, other lineage	702
+moderate	3	34	relapse, same lineage	864
+moderate	3	35	reinfection	1032
+moderate	3	35	relapse, other lineage	797
+moderate	3	35	relapse, same lineage	858
+moderate	3	36	reinfection	1063
+moderate	3	36	relapse, other lineage	829
+moderate	3	36	relapse, same lineage	904
+moderate	3	37	reinfection	1107
+moderate	3	37	relapse, other lineage	893
+moderate	3	37	relapse, same lineage	924
+moderate	3	38	reinfection	1077
+moderate	3	38	relapse, other lineage	839
+moderate	3	38	relapse, same lineage	856
+moderate	3	39	reinfection	1160
+moderate	3	39	relapse, other lineage	881
+moderate	3	39	relapse, same lineage	1016
+moderate	3	40	reinfection	993
+moderate	3	40	relapse, other lineage	789
+moderate	3	40	relapse, same lineage	814
+moderate	3	41	reinfection	948
+moderate	3	41	relapse, other lineage	712
+moderate	3	41	relapse, same lineage	948
+moderate	3	42	reinfection	1106
+moderate	3	42	relapse, other lineage	779
+moderate	3	42	relapse, same lineage	933
+moderate	3	43	reinfection	949
+moderate	3	43	relapse, other lineage	763
+moderate	3	43	relapse, same lineage	848
+moderate	3	44	reinfection	852
+moderate	3	44	relapse, other lineage	597
+moderate	3	44	relapse, same lineage	824
+moderate	3	45	reinfection	963
+moderate	3	45	relapse, other lineage	699
+moderate	3	45	relapse, same lineage	811
+moderate	3	46	reinfection	1035
+moderate	3	46	relapse, other lineage	827
+moderate	3	46	relapse, same lineage	909
+moderate	3	47	reinfection	863
+moderate	3	47	relapse, other lineage	689
+moderate	3	47	relapse, same lineage	813
+moderate	3	48	reinfection	972
+moderate	3	48	relapse, other lineage	731
+moderate	3	48	relapse, same lineage	841
+moderate	3	49	reinfection	813
+moderate	3	49	relapse, other lineage	635
+moderate	3	49	relapse, same lineage	757
+moderate	3	50	reinfection	901
+moderate	3	50	relapse, other lineage	649
+moderate	3	50	relapse, same lineage	757
+high	1	1	reinfection	66
+high	1	1	relapse, other lineage	16
+high	1	1	relapse, same lineage	275
+high	1	2	reinfection	993
+high	1	2	relapse, other lineage	569
+high	1	2	relapse, same lineage	1019
+high	1	3	reinfection	2352
+high	1	3	relapse, other lineage	1856
+high	1	3	relapse, same lineage	1413
+high	1	4	reinfection	2692
+high	1	4	relapse, other lineage	2436
+high	1	4	relapse, same lineage	1272
+high	1	5	reinfection	2619
+high	1	5	relapse, other lineage	2420
+high	1	5	relapse, same lineage	1185
+high	1	6	reinfection	2580
+high	1	6	relapse, other lineage	2440
+high	1	6	relapse, same lineage	1324
+high	1	7	reinfection	3176
+high	1	7	relapse, other lineage	2906
+high	1	7	relapse, same lineage	1362
+high	1	8	reinfection	3112
+high	1	8	relapse, other lineage	2913
+high	1	8	relapse, same lineage	1325
+high	1	9	reinfection	3056
+high	1	9	relapse, other lineage	2934
+high	1	9	relapse, same lineage	1189
+high	1	10	reinfection	3105
+high	1	10	relapse, other lineage	2925
+high	1	10	relapse, same lineage	1267
+high	1	11	reinfection	2994
+high	1	11	relapse, other lineage	2857
+high	1	11	relapse, same lineage	1264
+high	1	12	reinfection	2701
+high	1	12	relapse, other lineage	2525
+high	1	12	relapse, same lineage	1188
+high	1	13	reinfection	2675
+high	1	13	relapse, other lineage	2575
+high	1	13	relapse, same lineage	1266
+high	1	14	reinfection	2537
+high	1	14	relapse, other lineage	2409
+high	1	14	relapse, same lineage	1225
+high	1	15	reinfection	2708
+high	1	15	relapse, other lineage	2527
+high	1	15	relapse, same lineage	1359
+high	1	16	reinfection	2734
+high	1	16	relapse, other lineage	2633
+high	1	16	relapse, same lineage	1208
+high	1	17	reinfection	2741
+high	1	17	relapse, other lineage	2297
+high	1	17	relapse, same lineage	1247
+high	1	18	reinfection	2638
+high	1	18	relapse, other lineage	2552
+high	1	18	relapse, same lineage	1228
+high	1	19	reinfection	2899
+high	1	19	relapse, other lineage	2506
+high	1	19	relapse, same lineage	1203
+high	1	20	reinfection	2628
+high	1	20	relapse, other lineage	2533
+high	1	20	relapse, same lineage	1156
+high	1	21	reinfection	2595
+high	1	21	relapse, other lineage	2371
+high	1	21	relapse, same lineage	1162
+high	1	22	reinfection	2864
+high	1	22	relapse, other lineage	2552
+high	1	22	relapse, same lineage	1256
+high	1	23	reinfection	2488
+high	1	23	relapse, other lineage	2390
+high	1	23	relapse, same lineage	1171
+high	1	24	reinfection	2639
+high	1	24	relapse, other lineage	2320
+high	1	24	relapse, same lineage	1115
+high	1	25	reinfection	2694
+high	1	25	relapse, other lineage	2496
+high	1	25	relapse, same lineage	1212
+high	1	26	reinfection	2689
+high	1	26	relapse, other lineage	2416
+high	1	26	relapse, same lineage	1242
+high	1	27	reinfection	2832
+high	1	27	relapse, other lineage	2528
+high	1	27	relapse, same lineage	1168
+high	1	28	reinfection	2972
+high	1	28	relapse, other lineage	2791
+high	1	28	relapse, same lineage	1251
+high	1	29	reinfection	2595
+high	1	29	relapse, other lineage	2510
+high	1	29	relapse, same lineage	1273
+high	1	30	reinfection	2992
+high	1	30	relapse, other lineage	2679
+high	1	30	relapse, same lineage	1295
+high	1	31	reinfection	2478
+high	1	31	relapse, other lineage	2335
+high	1	31	relapse, same lineage	1118
+high	1	32	reinfection	2510
+high	1	32	relapse, other lineage	2443
+high	1	32	relapse, same lineage	1176
+high	1	33	reinfection	2757
+high	1	33	relapse, other lineage	2647
+high	1	33	relapse, same lineage	1145
+high	1	34	reinfection	2838
+high	1	34	relapse, other lineage	2519
+high	1	34	relapse, same lineage	1245
+high	1	35	reinfection	2862
+high	1	35	relapse, other lineage	2752
+high	1	35	relapse, same lineage	1200
+high	1	36	reinfection	3080
+high	1	36	relapse, other lineage	2953
+high	1	36	relapse, same lineage	1327
+high	1	37	reinfection	2816
+high	1	37	relapse, other lineage	2876
+high	1	37	relapse, same lineage	1184
+high	1	38	reinfection	2559
+high	1	38	relapse, other lineage	2575
+high	1	38	relapse, same lineage	1256
+high	1	39	reinfection	2884
+high	1	39	relapse, other lineage	2706
+high	1	39	relapse, same lineage	1299
+high	1	40	reinfection	2692
+high	1	40	relapse, other lineage	2494
+high	1	40	relapse, same lineage	1200
+high	1	41	reinfection	2656
+high	1	41	relapse, other lineage	2448
+high	1	41	relapse, same lineage	1177
+high	1	42	reinfection	2821
+high	1	42	relapse, other lineage	2884
+high	1	42	relapse, same lineage	1275
+high	1	43	reinfection	2696
+high	1	43	relapse, other lineage	2535
+high	1	43	relapse, same lineage	1202
+high	1	44	reinfection	2620
+high	1	44	relapse, other lineage	2518
+high	1	44	relapse, same lineage	1169
+high	1	45	reinfection	2610
+high	1	45	relapse, other lineage	2413
+high	1	45	relapse, same lineage	1224
+high	1	46	reinfection	2634
+high	1	46	relapse, other lineage	2540
+high	1	46	relapse, same lineage	1203
+high	1	47	reinfection	2594
+high	1	47	relapse, other lineage	2507
+high	1	47	relapse, same lineage	1290
+high	1	48	reinfection	2970
+high	1	48	relapse, other lineage	2771
+high	1	48	relapse, same lineage	1297
+high	1	49	reinfection	2899
+high	1	49	relapse, other lineage	2738
+high	1	49	relapse, same lineage	1206
+high	1	50	reinfection	2747
+high	1	50	relapse, other lineage	2539
+high	1	50	relapse, same lineage	1263
+high	2	1	reinfection	66
+high	2	1	relapse, other lineage	21
+high	2	1	relapse, same lineage	289
+high	2	2	reinfection	953
+high	2	2	relapse, other lineage	570
+high	2	2	relapse, same lineage	1012
+high	2	3	reinfection	2446
+high	2	3	relapse, other lineage	1779
+high	2	3	relapse, same lineage	1362
+high	2	4	reinfection	2556
+high	2	4	relapse, other lineage	2461
+high	2	4	relapse, same lineage	1281
+high	2	5	reinfection	2891
+high	2	5	relapse, other lineage	2758
+high	2	5	relapse, same lineage	1290
+high	2	6	reinfection	3048
+high	2	6	relapse, other lineage	2851
+high	2	6	relapse, same lineage	1308
+high	2	7	reinfection	2876
+high	2	7	relapse, other lineage	2903
+high	2	7	relapse, same lineage	1276
+high	2	8	reinfection	2736
+high	2	8	relapse, other lineage	2518
+high	2	8	relapse, same lineage	1181
+high	2	9	reinfection	2856
+high	2	9	relapse, other lineage	2666
+high	2	9	relapse, same lineage	1270
+high	2	10	reinfection	2677
+high	2	10	relapse, other lineage	2643
+high	2	10	relapse, same lineage	1137
+high	2	11	reinfection	2643
+high	2	11	relapse, other lineage	2374
+high	2	11	relapse, same lineage	1153
+high	2	12	reinfection	2746
+high	2	12	relapse, other lineage	2663
+high	2	12	relapse, same lineage	1241
+high	2	13	reinfection	2890
+high	2	13	relapse, other lineage	2638
+high	2	13	relapse, same lineage	1143
+high	2	14	reinfection	2712
+high	2	14	relapse, other lineage	2434
+high	2	14	relapse, same lineage	1137
+high	2	15	reinfection	2857
+high	2	15	relapse, other lineage	2620
+high	2	15	relapse, same lineage	1222
+high	2	16	reinfection	2663
+high	2	16	relapse, other lineage	2772
+high	2	16	relapse, same lineage	1204
+high	2	17	reinfection	2537
+high	2	17	relapse, other lineage	2385
+high	2	17	relapse, same lineage	1212
+high	2	18	reinfection	2788
+high	2	18	relapse, other lineage	2457
+high	2	18	relapse, same lineage	1119
+high	2	19	reinfection	2711
+high	2	19	relapse, other lineage	2533
+high	2	19	relapse, same lineage	1320
+high	2	20	reinfection	2709
+high	2	20	relapse, other lineage	2593
+high	2	20	relapse, same lineage	1182
+high	2	21	reinfection	2584
+high	2	21	relapse, other lineage	2369
+high	2	21	relapse, same lineage	1205
+high	2	22	reinfection	2719
+high	2	22	relapse, other lineage	2362
+high	2	22	relapse, same lineage	1189
+high	2	23	reinfection	2526
+high	2	23	relapse, other lineage	2464
+high	2	23	relapse, same lineage	1231
+high	2	24	reinfection	2521
+high	2	24	relapse, other lineage	2270
+high	2	24	relapse, same lineage	1177
+high	2	25	reinfection	2637
+high	2	25	relapse, other lineage	2364
+high	2	25	relapse, same lineage	1143
+high	2	26	reinfection	2542
+high	2	26	relapse, other lineage	2444
+high	2	26	relapse, same lineage	1323
+high	2	27	reinfection	2505
+high	2	27	relapse, other lineage	2460
+high	2	27	relapse, same lineage	1210
+high	2	28	reinfection	2912
+high	2	28	relapse, other lineage	2693
+high	2	28	relapse, same lineage	1263
+high	2	29	reinfection	2789
+high	2	29	relapse, other lineage	2772
+high	2	29	relapse, same lineage	1214
+high	2	30	reinfection	2539
+high	2	30	relapse, other lineage	2327
+high	2	30	relapse, same lineage	1168
+high	2	31	reinfection	2744
+high	2	31	relapse, other lineage	2560
+high	2	31	relapse, same lineage	1115
+high	2	32	reinfection	2519
+high	2	32	relapse, other lineage	2428
+high	2	32	relapse, same lineage	1148
+high	2	33	reinfection	2756
+high	2	33	relapse, other lineage	2445
+high	2	33	relapse, same lineage	1166
+high	2	34	reinfection	2341
+high	2	34	relapse, other lineage	2201
+high	2	34	relapse, same lineage	1196
+high	2	35	reinfection	2700
+high	2	35	relapse, other lineage	2647
+high	2	35	relapse, same lineage	1250
+high	2	36	reinfection	2884
+high	2	36	relapse, other lineage	2614
+high	2	36	relapse, same lineage	1162
+high	2	37	reinfection	2883
+high	2	37	relapse, other lineage	2880
+high	2	37	relapse, same lineage	1252
+high	2	38	reinfection	2801
+high	2	38	relapse, other lineage	2501
+high	2	38	relapse, same lineage	1198
+high	2	39	reinfection	3004
+high	2	39	relapse, other lineage	2665
+high	2	39	relapse, same lineage	1267
+high	2	40	reinfection	2726
+high	2	40	relapse, other lineage	2627
+high	2	40	relapse, same lineage	1237
+high	2	41	reinfection	2949
+high	2	41	relapse, other lineage	2855
+high	2	41	relapse, same lineage	1326
+high	2	42	reinfection	2732
+high	2	42	relapse, other lineage	2730
+high	2	42	relapse, same lineage	1204
+high	2	43	reinfection	2728
+high	2	43	relapse, other lineage	2529
+high	2	43	relapse, same lineage	1246
+high	2	44	reinfection	2696
+high	2	44	relapse, other lineage	2634
+high	2	44	relapse, same lineage	1233
+high	2	45	reinfection	2816
+high	2	45	relapse, other lineage	2598
+high	2	45	relapse, same lineage	1273
+high	2	46	reinfection	2687
+high	2	46	relapse, other lineage	2587
+high	2	46	relapse, same lineage	1219
+high	2	47	reinfection	2536
+high	2	47	relapse, other lineage	2448
+high	2	47	relapse, same lineage	1243
+high	2	48	reinfection	2900
+high	2	48	relapse, other lineage	2637
+high	2	48	relapse, same lineage	1399
+high	2	49	reinfection	2870
+high	2	49	relapse, other lineage	2798
+high	2	49	relapse, same lineage	1357
+high	2	50	reinfection	2731
+high	2	50	relapse, other lineage	2695
+high	2	50	relapse, same lineage	1276
+high	3	1	reinfection	35
+high	3	1	relapse, other lineage	17
+high	3	1	relapse, same lineage	161
+high	3	2	reinfection	951
+high	3	2	relapse, other lineage	458
+high	3	2	relapse, same lineage	1030
+high	3	3	reinfection	2270
+high	3	3	relapse, other lineage	1923
+high	3	3	relapse, same lineage	1403
+high	3	4	reinfection	2438
+high	3	4	relapse, other lineage	2213
+high	3	4	relapse, same lineage	1142
+high	3	5	reinfection	2492
+high	3	5	relapse, other lineage	2357
+high	3	5	relapse, same lineage	1212
+high	3	6	reinfection	2583
+high	3	6	relapse, other lineage	2303
+high	3	6	relapse, same lineage	1138
+high	3	7	reinfection	2613
+high	3	7	relapse, other lineage	2362
+high	3	7	relapse, same lineage	1150
+high	3	8	reinfection	2712
+high	3	8	relapse, other lineage	2534
+high	3	8	relapse, same lineage	1252
+high	3	9	reinfection	2584
+high	3	9	relapse, other lineage	2466
+high	3	9	relapse, same lineage	1165
+high	3	10	reinfection	2721
+high	3	10	relapse, other lineage	2644
+high	3	10	relapse, same lineage	1272
+high	3	11	reinfection	2728
+high	3	11	relapse, other lineage	2669
+high	3	11	relapse, same lineage	1227
+high	3	12	reinfection	2619
+high	3	12	relapse, other lineage	2571
+high	3	12	relapse, same lineage	1259
+high	3	13	reinfection	2665
+high	3	13	relapse, other lineage	2505
+high	3	13	relapse, same lineage	1282
+high	3	14	reinfection	2960
+high	3	14	relapse, other lineage	2676
+high	3	14	relapse, same lineage	1275
+high	3	15	reinfection	2665
+high	3	15	relapse, other lineage	2563
+high	3	15	relapse, same lineage	1234
+high	3	16	reinfection	2828
+high	3	16	relapse, other lineage	2762
+high	3	16	relapse, same lineage	1156
+high	3	17	reinfection	2578
+high	3	17	relapse, other lineage	2363
+high	3	17	relapse, same lineage	1244
+high	3	18	reinfection	2690
+high	3	18	relapse, other lineage	2490
+high	3	18	relapse, same lineage	1171
+high	3	19	reinfection	2672
+high	3	19	relapse, other lineage	2428
+high	3	19	relapse, same lineage	1222
+high	3	20	reinfection	2476
+high	3	20	relapse, other lineage	2528
+high	3	20	relapse, same lineage	1237
+high	3	21	reinfection	2992
+high	3	21	relapse, other lineage	2735
+high	3	21	relapse, same lineage	1243
+high	3	22	reinfection	2756
+high	3	22	relapse, other lineage	2632
+high	3	22	relapse, same lineage	1263
+high	3	23	reinfection	2698
+high	3	23	relapse, other lineage	2587
+high	3	23	relapse, same lineage	1262
+high	3	24	reinfection	2618
+high	3	24	relapse, other lineage	2535
+high	3	24	relapse, same lineage	1269
+high	3	25	reinfection	2530
+high	3	25	relapse, other lineage	2631
+high	3	25	relapse, same lineage	1318
+high	3	26	reinfection	2696
+high	3	26	relapse, other lineage	2457
+high	3	26	relapse, same lineage	1170
+high	3	27	reinfection	2610
+high	3	27	relapse, other lineage	2476
+high	3	27	relapse, same lineage	1100
+high	3	28	reinfection	2606
+high	3	28	relapse, other lineage	2362
+high	3	28	relapse, same lineage	1143
+high	3	29	reinfection	2671
+high	3	29	relapse, other lineage	2462
+high	3	29	relapse, same lineage	1165
+high	3	30	reinfection	2691
+high	3	30	relapse, other lineage	2505
+high	3	30	relapse, same lineage	1200
+high	3	31	reinfection	2974
+high	3	31	relapse, other lineage	2661
+high	3	31	relapse, same lineage	1234
+high	3	32	reinfection	2902
+high	3	32	relapse, other lineage	2729
+high	3	32	relapse, same lineage	1329
+high	3	33	reinfection	2685
+high	3	33	relapse, other lineage	2435
+high	3	33	relapse, same lineage	1260
+high	3	34	reinfection	2972
+high	3	34	relapse, other lineage	2791
+high	3	34	relapse, same lineage	1203
+high	3	35	reinfection	3158
+high	3	35	relapse, other lineage	2976
+high	3	35	relapse, same lineage	1259
+high	3	36	reinfection	2723
+high	3	36	relapse, other lineage	2727
+high	3	36	relapse, same lineage	1251
+high	3	37	reinfection	2625
+high	3	37	relapse, other lineage	2557
+high	3	37	relapse, same lineage	1250
+high	3	38	reinfection	2788
+high	3	38	relapse, other lineage	2474
+high	3	38	relapse, same lineage	1274
+high	3	39	reinfection	3173
+high	3	39	relapse, other lineage	2879
+high	3	39	relapse, same lineage	1311
+high	3	40	reinfection	2997
+high	3	40	relapse, other lineage	2956
+high	3	40	relapse, same lineage	1264
+high	3	41	reinfection	2765
+high	3	41	relapse, other lineage	2687
+high	3	41	relapse, same lineage	1195
+high	3	42	reinfection	2724
+high	3	42	relapse, other lineage	2662
+high	3	42	relapse, same lineage	1283
+high	3	43	reinfection	2531
+high	3	43	relapse, other lineage	2597
+high	3	43	relapse, same lineage	1259
+high	3	44	reinfection	2827
+high	3	44	relapse, other lineage	2570
+high	3	44	relapse, same lineage	1290
+high	3	45	reinfection	2897
+high	3	45	relapse, other lineage	2821
+high	3	45	relapse, same lineage	1291
+high	3	46	reinfection	2770
+high	3	46	relapse, other lineage	2838
+high	3	46	relapse, same lineage	1303
+high	3	47	reinfection	2788
+high	3	47	relapse, other lineage	2587
+high	3	47	relapse, same lineage	1269
+high	3	48	reinfection	2605
+high	3	48	relapse, other lineage	2481
+high	3	48	relapse, same lineage	1153
+high	3	49	reinfection	2655
+high	3	49	relapse, other lineage	2416
+high	3	49	relapse, same lineage	1231
+high	3	50	reinfection	2746
+high	3	50	relapse, other lineage	2542
+high	3	50	relapse, same lineage	1286

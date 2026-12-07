@@ -1,0 +1,17 @@
+setting	seed	sources	events_identical	state_identical	trees_bytes_identical	trees_identical_but_provenance
+default	1	5	TRUE	TRUE	FALSE	TRUE
+default	2	5	TRUE	TRUE	FALSE	TRUE
+default	3	5	TRUE	TRUE	FALSE	TRUE
+calibrated	1	5	TRUE	TRUE	FALSE	TRUE
+calibrated	2	5	TRUE	TRUE	FALSE	TRUE
+calibrated	3	5	TRUE	TRUE	FALSE	TRUE
+default	4	4	TRUE	TRUE	FALSE	TRUE
+default	5	4	TRUE	TRUE	FALSE	TRUE
+default	6	4	TRUE	TRUE	FALSE	TRUE
+default	7	4	TRUE	TRUE	FALSE	TRUE
+default	8	4	TRUE	TRUE	FALSE	TRUE
+calibrated	4	4	TRUE	TRUE	FALSE	TRUE
+calibrated	5	4	TRUE	TRUE	FALSE	TRUE
+calibrated	6	4	TRUE	TRUE	FALSE	TRUE
+calibrated	7	4	TRUE	TRUE	FALSE	TRUE
+calibrated	8	4	TRUE	TRUE	FALSE	TRUE
