@@ -1,0 +1,5 @@
+metric	label	lo	hi
+relapses_per_py	relapses per person-year	0.4	4.5
+molfob_per_py	molFOB	1	15
+moi_median	median MOI	1	2
+relapse_frac	relapse fraction	0.45	0.9

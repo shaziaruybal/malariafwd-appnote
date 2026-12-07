@@ -1,0 +1,9 @@
+row	expected	observed	n	setting	quoted_expected	quoted_observed	matches_quote
+Activation without latency	0.722222222222222	0.698660714285714	313 of 448 resolved	test-run.R: 120 hosts, 240 mosquitoes, biting 0.12, 365 days, seed 2	0.722	0.699	TRUE
+Activation after two stages	0.479903034361645	0.501144164759726	438 of 874 resolved	test-run.R: 300 imports on day 2, no onward transmission, chromosome 1, K_LATENCY 2, DELTA_LATENCY 1/100; ended on day 1146 of 1,500, seed 3	0.48	0.501	TRUE
+No reservoir (nu = 0)	0	0	relapses	check_parameters.R: 80 hosts, 160 mosquitoes, biting 0.10, 400 days, 10 founders, one oocyst and one genotype, seed 1	0	0	TRUE
+Duration of patency (days)	2	2.018	1000 founder clones	test-run.R: 1,000 founder hosts, one lineage each, MEAN_BLOOD_STAGE_DURATION 2, 40 days, seed 6	2	2.02	TRUE
+IBD segment length, same oocyst (Mb)	0.485870445216168	0.483	85 pairs from 45 oocysts (+/- 0.017 Mb)	audit_arg_junctions.R: 120 hosts, 240 mosquitoes, biting 0.14, 500 days, 20 founders / 12 lineages, seed 7	0.49	0.48	TRUE
+IBD segment length, parent and product (Mb)	0.75863219866574	0.777	100 products	audit_arg_recombination.R: as audit_arg_junctions.R; tested by a KS test against the map and crossovers per product	0.76	0.78	TRUE
+Relapse and its source hypnozoite (genome-wide IBD)	1	1	218, 362, 265 relapses	audit_events_and_ibd.R: 80 hosts, 160 mosquitoes, 400 days, 8 founder lineages; configurations one_genotype, all seed 1	1	1	TRUE
+Distinct founder lineages (maximum genome-wide IBD)	0	0	28 pairs in each audit	audit_events_and_ibd.R, as above	0	0	TRUE

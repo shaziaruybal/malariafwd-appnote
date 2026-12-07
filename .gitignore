@@ -1,0 +1,14 @@
+# the pinned malariafwd v0.1.0 install and the read-only reference checkout (setup.R makes both)
+lib/
+upstream/
+# raw run directories, GB-scale; results/ and figures/ hold what is committed
+runs/
+.claude/
+
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+
+# Python bytecode
+__pycache__/

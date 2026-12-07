@@ -1,0 +1,25 @@
+item	value
+cpu	Apple M5
+cores	10
+performance_cores	4
+efficiency_cores	6
+ram_gb	32
+os	macOS 26.3
+R	4.5.2
+SLiM	5.2
+Python	3.13
+tskit	1.0.4
+numpy	2.5.5
+reticulate	1.46.0
+malariafwd	0.1.0
+malariafwd_commit	e44fa9b81a85382131a12cae323f903559a1db7f
+model_md5	9c6e31a5fd24bb16b305a209de0c0747
+data.table	1.18.2.1
+future	1.75.0
+parallelly	1.48.0
+processx	3.8.7
+runs_slim_version	5.2
+runs_malariafwd_version	0.1.0
+runs_model_md5	9c6e31a5fd24bb16b305a209de0c0747
+runs_first_finished	2026-12-04T00:42:54Z
+runs_last_finished	2026-12-07T12:16:02Z

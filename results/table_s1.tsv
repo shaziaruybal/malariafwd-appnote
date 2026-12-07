@@ -1,0 +1,19 @@
+parameter	meaning	default	value	package_source
+BITING_RATE	Bite probability per mosquito per day	0.10	0.1	
+P_TRANS_HV	Probability of uptake from an infectious host	0.50	0.5	
+P_TRANS_VH	Probability of transmission from an infectious mosquito	0.50	0.5	
+EIP_DAYS	Extrinsic incubation period in days	10	10	
+MOSQ_LIFESPAN	Mean adult lifespan in days	10	10	
+LAMBDA_OOCYSTS	Oocyst count parameter before truncation	2	2	membrane feeds of wild An. arabiensis in Ethiopia give a median of 7.2 oocysts per midgut (Ayele et al. 2023)
+LAMBDA_SPOROZOITES	Product count parameter before truncation	2	2	
+RECOMB_RATE	Within-chromosome crossover rate per bp	−1 (map rate)	-1	Jiang et al. (2011)
+P_PRIMARY	Primary establishment per transmitted lineage, p	1	1	White et al. (2014), base model
+NU_HYPNOZOITE_BATCH	Mean hypnozoite count per successful bite, ν	3	3	White et al. (2014), section 2
+ALPHA_ACTIVATE	Activation per eligible hypnozoite per day, f	1/170	0.00588235294117647	an average carriage of about 170 days (Mehra et al. 2024b); White et al. (2014) estimate 1/332
+MU_HYPNOZOITE	Death per hypnozoite per day, μ	1/442	0.00226244343891403	as in Mehra et al. (2024a), who credit White et al. (2014), whose table gives 1/425
+K_LATENCY	Number of latency stages, m	0	0	White et al. (2014)
+DELTA_LATENCY	Progression per latent batch per day, δ	1/100	0.01	
+MEAN_BLOOD_STAGE_DURATION	Mean untreated patent duration in days, d	60	60	White et al. (2014)
+BLOODCURE_COVERAGE	Treatment probability given detection	0	0	
+P_DETECT_PRIMARY	Detection of a primary infection or import	1	1	
+P_DETECT_RELAPSE	Detection of a relapse	1	1	

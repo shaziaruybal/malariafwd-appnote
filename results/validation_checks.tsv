@@ -1,0 +1,6 @@
+script	passed	failed	skipped	malariafwd	commit
+audit_events_and_ibd.R	123	0		0.1.0	e44fa9b81a85382131a12cae323f903559a1db7f
+check_parameters.R	38	0		0.1.0	e44fa9b81a85382131a12cae323f903559a1db7f
+audit_arg_junctions.R	6	0		0.1.0	e44fa9b81a85382131a12cae323f903559a1db7f
+audit_arg_recombination.R	4	0		0.1.0	e44fa9b81a85382131a12cae323f903559a1db7f
+test-run.R	108	0	0	0.1.0	e44fa9b81a85382131a12cae323f903559a1db7f
